@@ -1,4 +1,4 @@
-# Células e Discipulado — servidor standalone (Docker, para Render Free)
+# Células — servidor standalone (Docker, para Render Free)
 FROM oven/bun:1
 WORKDIR /app
 COPY package.json ./

@@ -1,5 +1,5 @@
 
-// Standalone host for Células e Discipulado (slug celulas-e-discipulado).
+// Standalone host for Células (slug celulas-e-discipulado).
 // Reuses the app's built server bundle (vendor/actions.js) and built client
 // (public/), re-implementing the small part of the Muse space runtime used:
 // POST /actions, ctx.db() (Drizzle + libsql over local SQLite),
@@ -259,5 +259,5 @@ const server = Bun.serve({
     return new Response("not found", { status: 404 });
   },
 });
-console.log(`Células e Discipulado standalone on http://localhost:${server.port} (db: ${DB_PATH})`);
+console.log(`Células standalone on http://localhost:${server.port} (db: ${DB_PATH})`);
 console.log(`Actions: ${Object.keys(Actions).join(", ")}`);

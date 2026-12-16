@@ -1,8 +1,8 @@
-# Células e Discipulado — deploy (GitHub + Render)
+# Células — deploy (GitHub + Render)
 
 © Victor Ryan Severino de Morais. Todos os direitos reservados.
 
-Servidor standalone (Bun + SQLite local) do app **Células e Discipulado**, no mesmo padrão do Cuzinho e Cuzão online.
+Servidor standalone (Bun + SQLite local) do app **Células**, no mesmo padrão do Cuzinho e Cuzão online.
 
 ## Rodar local
 ```bash

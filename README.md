@@ -1,4 +1,4 @@
-# Células e Discipulado
+# Células
 
 © Victor Ryan Severino de Morais. Todos os direitos reservados.
 
