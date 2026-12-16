@@ -1,0 +1,10 @@
+# Render Blueprint — deploy em 1 clique a partir do repositório GitHub.
+# Plano Free: $0, sem cartão. Dorme após 15 min sem uso; acorda em ~30-60s.
+# ATENÇÃO: disco efêmero no Free — banco/arquivos podem resetar em restart/deploy.
+services:
+  - type: web
+    name: celulas-e-discipulado
+    env: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
